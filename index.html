@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meter to Kilometer Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="converter-container">
+        <h2>Unit Converter</h2>
+
+        <div class="input-group">
+            <input type="number" id="inputValue" placeholder="Enter Any Value..." oninput="convert()">
+        </div>
+
+        <div class="dropdown-group">
+            <select id="fromUnit" onchange="convert()">
+                <option value="meters">Meters</option>
+                <option value="kilometers">Kilometers</option>
+            </select>
+
+            <span>to</span>
+
+            <select id="toUnit" onchange="convert()">
+                <option value="kilometers">Kilometers</option>
+                <option value="meters">Meters</option>
+            </select>
+        </div>
+
+        <div id="resultText">Result...</div>
+    </div>
+
+    <script src="script.js">
+
+    </script>
+
+</body>
+
+</html>
